@@ -19,7 +19,7 @@ spring:
                 - name: CircuitBreaker
                   args:
                     name: userServiceCircuitBreaker
-                    fallbackUri: forward:/fallback/user-service
+                    fallbackUri: forward:/fallback/users
 
             - id: notification-service
               uri: lb://notification-service

@@ -58,6 +58,8 @@ class ConfigServerApplicationTests {
 
         assertEquals(200, response.statusCode());
         assertTrue(response.body().contains("lb://user-service"));
+        assertTrue(response.body().contains("userServiceCircuitBreaker"));
+        assertTrue(response.body().contains("forward:/fallback/users"));
         assertTrue(response.body().contains("PreserveHostHeader"));
         assertTrue(response.body().contains("CircuitBreaker"));
         assertTrue(response.body().contains("eureka.client.service-url.defaultZone"));
